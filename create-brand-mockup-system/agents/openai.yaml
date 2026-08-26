@@ -1,0 +1,14 @@
+interface:
+  display_name: Brand Mockup Studio
+  short_description: Classify, create, and package brand mockups
+  default_prompt: Use $create-brand-mockup-system to classify my product and print
+    scope, then create a cohesive mockup set and deliver a ZIP.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
